@@ -8,8 +8,8 @@ import {
   FaCode,
   FaLaptopHouse,
   FaBuilding,
-  FaMoneyBillTrendUp,
 } from "react-icons/fa";
+import { FaMoneyBillTrendUp } from "react-icons/fa6";
 
 function Experience() {
   const experiences = [

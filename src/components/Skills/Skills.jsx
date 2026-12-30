@@ -21,6 +21,7 @@ const skillCategories = [
       "JavaScript",
       "C/C++",
       "HTML/CSS",
+      "Golang",
     ],
   },
   {
@@ -32,6 +33,7 @@ const skillCategories = [
       "Flask",
       "REST APIs",
       "React",
+      "NestJS",
     ],
   },
   {

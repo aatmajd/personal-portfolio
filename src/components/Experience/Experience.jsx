@@ -8,10 +8,34 @@ import {
   FaCode,
   FaLaptopHouse,
   FaBuilding,
+  FaMoneyBillTrendUp,
 } from "react-icons/fa";
 
 function Experience() {
   const experiences = [
+    {
+      icon: FaMoneyBillTrendUp,
+
+      role: "SDE Intern",
+
+      company: "Incred Money",
+
+      duration: "Sept 2026 - Present",
+
+      mode: {
+  type: "On-site",
+  icon: FaBuilding,
+},
+
+      highlights: [
+        "Contributing to the development of financial technology platforms across broking, mutual funds, and internal partner management systems.",
+        "Developed and integrated a Forgot Password module to enhance authentication and account recovery workflows.",
+        "Worked on Vulnerability Assessment and Penetration Testing (VAPT) tasks to identify and address potential application security vulnerabilities.",
+        "Building and maintaining backend services using Node.js, NestJS, and the MERN stack.",
+        "Gained hands-on experience with Golang for backend development and service-oriented architectures"
+      ],
+    },
+
     {
       icon: FaBrain,
 
